@@ -23,7 +23,9 @@ import sys
 
 # The line: the Friday deploy broke login; the fix is a revert.
 # "Friday" carries the hour's humour (the cursed Friday deploy);
-# "broke login" names the break; "reverted" names the fix.
+# "broke login" names the break in three words; "reverted" names the
+# fix in one - the canonical Friday 5 PM move is undoing the bad deploy,
+# not patching forward into the weekend.
 LINE = "fix: Friday deploy broke login; reverted"
 
 GATE_MIN = 1

@@ -5,9 +5,9 @@ Char counts include every character (no trailing newline in the file).
 | # | Line | Chars |
 |---|------|------:|
 | 1 | `fix: Friday deploy broke login; reverted` | 40 |
-| 2 | `hotfix: revert Friday deploy, login restored` | 47 |
-| 3 | `fix: deploy broke prod login; rolled back at 5pm` | 50 |
-| 4 | `hotfix: Friday deploy broke checkout; reverted` | 45 |
+| 2 | `hotfix: revert Friday deploy, login restored` | 44 |
+| 3 | `fix: deploy broke prod login; rolled back at 5pm` | 48 |
+| 4 | `hotfix: Friday deploy broke checkout; reverted` | 46 |
 | 5 | `fix: revert Friday's deploy — login works again` | 47 |
 | 6 | `hotfix: rollback the 5pm deploy, login restored` | 47 |
 
@@ -35,6 +35,6 @@ Char counts include every character (no trailing newline in the file).
   the break.
 
 Why not the others: #2/#6 say "login restored" but never say the deploy
-broke it (weaker on the break); #3 adds "at 5pm" as filler and is 10
+broke it (weaker on the break); #3 adds "at 5pm" as filler and is 8
 chars longer; #4 names checkout, a less canonical Friday casualty than
 login; #5's em dash and "works again" are chatty, not log-grade.
